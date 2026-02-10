@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The best way to build a modern, Next.js backend | Payload</title>
+    <meta name="description" content="Payload is both an app framework and a headless CMS. It's truly the Rails for TypeScript—and you get an admin panel.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="logo">PAYLOAD</a>
+                <span class="nav-divider">|</span>
+                <span class="nav-section">Developers</span>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-link">Docs</a>
+                <a href="#" class="nav-link-button">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">The best way to build a modern backend.</h1>
+            <p class="hero-description">No black magic and fully open source, Payload is both an app framework and a headless CMS. It's truly the Rails for TypeScript—and you get an admin panel.</p>
+            <a href="#" class="hero-cta">
+                <span>Explore the Docs</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="hero-visual">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="code-title">payload.config.ts</span>
+                    </div>
+                    <div class="code-content">
+                        <pre><code><span class="code-import">import</span> { <span class="code-function">buildConfig</span> } <span class="code-import">from</span> <span class="code-string">'payload/config'</span>
+<span class="code-import">import</span> { <span class="code-function">mongooseAdapter</span> } <span class="code-import">from</span> <span class="code-string">'@payloadcms/db-mongodb'</span>
+
+<span class="code-keyword">export default</span> <span class="code-function">buildConfig</span>({
+  <span class="code-property">admin</span>: {
+    <span class="code-property">bundler</span>: <span class="code-function">viteBundler</span>(),
+  },
+  <span class="code-property">db</span>: <span class="code-function">mongooseAdapter</span>({}),
+  <span class="code-property">collections</span>: [<span class="code-comment">/* ... */</span>],
+})</code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schema Section -->
+    <section class="section schema-section">
+        <div class="container">
+            <h2 class="section-title">Define your schema in code and get a full TypeScript backend and admin panel. Instantly.</h2>
+            <p class="section-description">Skip the hassle of building your own admin panel or using an ORM. With Payload, access a comprehensive, open-source solution that includes built-in authentication, access control, and more, all without the need for additional frameworks or tools.</p>
+            <a href="#" class="section-link">
+                <span>Read the Docs</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+            <div class="schema-visual">
+                <img src="https://via.placeholder.com/1200x700/1a1a1a/ffffff?text=Admin+Panel+Preview" alt="Admin Panel Preview" class="schema-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Next.js Section -->
+    <section class="section nextjs-section">
+        <div class="container">
+            <h2 class="section-title centered">Payload is Next.js native</h2>
+            <p class="section-description centered">Payload is built on Next.js, ensuring less hassle, more speed, and enhancing your projects from the ground up.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h5 class="feature-label">Fully Leverage React Server Components</h5>
+                    <p class="feature-text">Extend your admin panel with server components, reducing client-side load and keeping business logic behind the scenes.</p>
+                </div>
+                <div class="feature-card">
+                    <h5 class="feature-label">Turbopack Out of Box</h5>
+                    <p class="feature-text">Payload supports Turbopack from the start, accelerating development with instant updates and a superior developer experience.</p>
+                </div>
+                <div class="feature-card">
+                    <h5 class="feature-label">Deploy Serverlessly</h5>
+                    <p class="feature-text">A Next.js foundation allows effortless deploy of your full stack to serverless platforms like Vercel, streamlining your workflow and boosting scalability.</p>
+                </div>
+                <div class="feature-card">
+                    <h5 class="feature-label">Harmonious Front and Back-End Deployment</h5>
+                    <p class="feature-text">Bring your front and back-end together in perfect harmony, simplifying deployment and enhancing collaboration across your entire stack.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="testimonial-content">
+                <p class="testimonial-quote">This elevates the Headless CMS experience to a new level.</p>
+                <div class="testimonial-author">
+                    <img src="https://via.placeholder.com/100x30/ffffff/000000?text=Vercel" alt="Vercel" class="testimonial-logo">
+                    <p class="testimonial-name">Guillermo Rauch, CEO, Vercel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code First Section -->
+    <section class="section code-features-section">
+        <div class="container">
+            <div class="code-feature-item">
+                <div class="code-feature-content">
+                    <span class="feature-number">01</span>
+                    <h3 class="code-feature-title">Unapologetically code-first</h3>
+                    <p class="code-feature-description">Central to its functionality, the Payload config efficiently scaffolds data storage, custom React components, hook logic, and more, all with the added benefit of TypeScript's strong typing for unmatched productivity.</p>
+                    <a href="#" class="section-link">
+                        <span>Read the Docs</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="code-feature-visual">
+                    <div class="code-window small">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="code-title">payload.config.ts</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-import">import</span> { <span class="code-function">buildConfig</span> } <span class="code-import">from</span> <span class="code-string">'payload/config'</span>
+
+<span class="code-keyword">export default</span> <span class="code-function">buildConfig</span>({
+  <span class="code-property">admin</span>: {
+    <span class="code-property">bundler</span>: <span class="code-function">webpackBundler</span>(),
+  },
+  <span class="code-property">db</span>: <span class="code-function">mongooseAdapter</span>({}),
+  <span class="code-property">editor</span>: <span class="code-function">lexicalEditor</span>({}),
+  <span class="code-property">collections</span>: [<span class="code-comment">/* ... */</span>],
+  <span class="code-property">globals</span>: [<span class="code-comment">/* ... */</span>],
+})</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-feature-item reverse">
+                <div class="code-feature-content">
+                    <span class="feature-number">02</span>
+                    <h3 class="code-feature-title">Local API</h3>
+                    <p class="code-feature-description">Payload's Local API lets you directly interact with your database on-server, bypassing third-party server latency for instant data access—transforming speed and efficiency in your apps.</p>
+                    <a href="#" class="section-link">
+                        <span>Read the Docs</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="code-feature-visual">
+                    <div class="code-window small">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="code-title">api.ts</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">const</span> post = <span class="code-keyword">await</span> payload.<span class="code-function">create</span>({
+  <span class="code-property">collection</span>: <span class="code-string">'posts'</span>,
+  <span class="code-property">data</span>: {
+    <span class="code-property">title</span>: <span class="code-string">'Hello World'</span>,
+    <span class="code-property">description</span>: <span class="code-string">'First post'</span>,
+  },
+  <span class="code-property">locale</span>: <span class="code-string">'en'</span>,
+  <span class="code-property">user</span>: userDoc,
+})</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="code-feature-item">
+                <div class="code-feature-content">
+                    <span class="feature-number">03</span>
+                    <h3 class="code-feature-title">Simplified Authentication</h3>
+                    <p class="code-feature-description">Payload offers out-of-the-box, customizable user authentication, ensuring secure identity verification both in the Admin panel and across your apps as needed.</p>
+                    <a href="#" class="section-link">
+                        <span>Read the Docs</span>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="code-feature-visual">
+                    <div class="code-window small">
+                        <div class="code-header">
+                            <div class="code-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="code-title">collections/Admins.ts</span>
+                        </div>
+                        <div class="code-content">
+                            <pre><code><span class="code-keyword">export const</span> Admins = {
+  <span class="code-property">slug</span>: <span class="code-string">'admins'</span>,
+  <span class="code-property">auth</span>: {
+    <span class="code-property">tokenExpiration</span>: <span class="code-number">7200</span>,
+    <span class="code-property">verify</span>: <span class="code-boolean">true</span>,
+    <span class="code-property">maxLoginAttempts</span>: <span class="code-number">5</span>,
+    <span class="code-property">lockTime</span>: <span class="code-number">600</span> * <span class="code-number">1000</span>,
+  },
+  <span class="code-property">fields</span>: [<span class="code-comment">/* ... */</span>],
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="section features-section">
+        <div class="container">
+            <h2 class="section-title centered">Features & extensibility designed so you'll never hit a roadblock.</h2>
+            <div class="cta-group">
+                <a href="#" class="cta-link">Read the docs</a>
+                <a href="#" class="cta-link">Payload on GitHub</a>
+            </div>
+            
+            <div class="features-list">
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">01</span>
+                    <h4 class="feature-item-title">Form builder</h4>
+                    <p class="feature-item-desc">Build and manage forms directly within the admin panel.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">02</span>
+                    <h4 class="feature-item-title">Multi-Tenancy</h4>
+                    <p class="feature-item-desc">Share infrastructure by setting up Payload as a multi-tenant application.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">03</span>
+                    <h4 class="feature-item-title">Reuse Payload authentication</h4>
+                    <p class="feature-item-desc">Payload auth works in your own projects too.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">04</span>
+                    <h4 class="feature-item-title">Localize content</h4>
+                    <p class="feature-item-desc">Easily localize content on a field by field basis.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">05</span>
+                    <h4 class="feature-item-title">Swap in custom components</h4>
+                    <p class="feature-item-desc">Extend the admin UI with React.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">06</span>
+                    <h4 class="feature-item-title">20+ field types</h4>
+                    <p class="feature-item-desc">Payload has a field type for anything you need.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">07</span>
+                    <h4 class="feature-item-title">Manage versions & drafts</h4>
+                    <p class="feature-item-desc">Preview drafts and store version history.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">08</span>
+                    <h4 class="feature-item-title">Handle file uploads</h4>
+                    <p class="feature-item-desc">Store uploads locally or in the cloud.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">09</span>
+                    <h4 class="feature-item-title">Extend with hooks</h4>
+                    <p class="feature-item-desc">A powerful pattern to add your own logic.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">10</span>
+                    <h4 class="feature-item-title">Local API</h4>
+                    <p class="feature-item-desc">Execute operations directly on your server.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">11</span>
+                    <h4 class="feature-item-title">Custom endpoints</h4>
+                    <p class="feature-item-desc">Add your own endpoints for custom functionality.</p>
+                </a>
+                <a href="#" class="feature-list-item">
+                    <span class="feature-item-number">12</span>
+                    <h4 class="feature-item-title">Access control</h4>
+                    <p class="feature-item-desc">Powerful function-based access control.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="section philosophy-section">
+        <div class="container">
+            <h2 class="section-title centered">No black magic. Just code the way it's meant to be.</h2>
+            <p class="philosophy-text">Magic should come not from obscuring the hard parts, but instead, watching the code you write become a project you're proud of. Payload is built on transparency, offering you full control with the safety net of conventions and best practices.</p>
+            <p class="philosophy-text">To say another way, if you ever have to "learn" Payload, we've failed. There are no closed doors here, only open paths to explore and innovate.</p>
+            <p class="philosophy-highlight">If we've done our job, Payload will make you a better developer.</p>
+            <a href="#" class="section-link centered-link">
+                <span>Payload on GitHub</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Payload provides solutions, not roadblocks.</h2>
+            <p class="cta-subtitle">Forever free and fully open-source under the MIT License.</p>
+            <div class="cta-command">
+                <code>npx create-payload-app</code>
+                <button class="copy-button" onclick="copyCommand()">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14 7V3H3V14H7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="7" y="7" width="10" height="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="cta-links">
+                <a href="#" class="cta-button primary">Explore Docs</a>
+                <a href="#" class="cta-button">Have a question?</a>
+                <a href="#" class="cta-button">Star us on Github</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4 class="footer-heading">Product</h4>
+                    <a href="#" class="footer-link">Why Payload</a>
+                    <a href="#" class="footer-link">Developers</a>
+                    <a href="#" class="footer-link">Enterprise</a>
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-heading">Resources</h4>
+                    <a href="#" class="footer-link">Docs</a>
+                    <a href="#" class="footer-link">New project</a>
+                    <a href="#" class="footer-link">Login</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Payload CMS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
